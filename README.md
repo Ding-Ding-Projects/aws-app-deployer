@@ -61,3 +61,9 @@ Read the [handoff](HANDOFF.md) for product flows, ownership and the integration 
 ## Browser preview and feature audit
 
 A protected browser companion supports remote AWS console sign-in and Dockerfile project intake. See [setup and current limits](docs/BROWSER-PREVIEW.md), [the complete feature audit](docs/FEATURE-AUDIT.md), and [the latest designer handoff](HANDOFF.md). Live AWS authentication, deployment and the temporary public tunnel remain unverified.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
